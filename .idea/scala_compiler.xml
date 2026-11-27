@@ -2,6 +2,6 @@
 <project version="4">
   <component name="ScalaCompilerConfiguration">
     <option name="separateProdTestSources" value="true" />
-    <profile name="sbt 1" modules="MiniProyectoCriptografia,MiniProyectoCriptografia.main,MiniProyectoCriptografia.test" />
+    <profile name="sbt 1" modules="ProyectoCriptografia,ProyectoCriptografia.main,ProyectoCriptografia.test" />
   </component>
 </project>

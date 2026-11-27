@@ -1,3 +1,4 @@
+package MiniProyecto
 
 import scala.util.{Try, Success, Failure}
 
@@ -121,6 +122,7 @@ object Criptografia{
       case Failure(error) =>
         println(s"Error: ${error.getMessage}")
     }
+
     println("\n===== CIFRADO XOR =====")
 
     val mensajeXOR = "scala"
